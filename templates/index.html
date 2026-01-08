@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="card">
+    <h2>Upload Document</h2>
+    <form action="/extract" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <button type="submit">Extract</button>
+    </form>
+    <p class="hint">Supported formats: PNG, JPG, JPEG, PDF</p>
+</div>
+{% endblock %}
